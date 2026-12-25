@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — VAIDEHI GST ERP</title>
+  <style>
+    :root {
+      --bg: #f5f6fa;
+      --card: #ffffff;
+      --text: #1c2233;
+      --muted: #5a647a;
+      --accent: #3f48b6;
+      --border: #e6eaf2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 32px auto;
+      padding: 0 16px 48px;
+    }
+    .header {
+      background: linear-gradient(135deg, #1b2442, #3f48b6);
+      color: #fff;
+      border-radius: 16px;
+      padding: 28px 28px 24px;
+      margin-bottom: 20px;
+    }
+    .header h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+    .header p {
+      margin: 0;
+      opacity: 0.9;
+      font-size: 0.95rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      color: #1b2442;
+    }
+    p { margin: 0 0 12px; color: var(--text); }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 12px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    .meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    .footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+    @media (max-width: 600px) {
+      .wrap { margin: 16px auto; }
+      .header, .card { padding: 20px 18px; border-radius: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <h1>Privacy Policy</h1>
+      <p>VAIDEHI GST ERP &mdash; Accounting, GST Billing &amp; Inventory App</p>
+      <p class="meta" style="color: rgba(255,255,255,0.82);">Effective Date: December 25, 2026 &nbsp;|&nbsp; Last Updated: December 25, 2026</p>
+    </div>
+
+    <div class="card">
+      <h2>1. Overview</h2>
+      <p>
+        <strong>VAIDEHI GST ERP</strong> is an offline-first Indian GST billing, inventory, and double-entry accounting application.
+        We respect your privacy and are committed to protecting the information you create and store using the app.
+        This Privacy Policy explains what data is collected, how it is used, which device permissions are required, and how you can delete your account and cloud data.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <p>
+        By default, all business records you create&mdash;including company details, financial years, party/customer ledgers, products, godowns, stock movements, vouchers, invoices, quotations, delivery challans, and app PIN lock hash&mdash;are stored locally on your device using an offline SQLite database.
+      </p>
+      <ul>
+        <li>Your App PIN is hashed locally using SHA-256 and is never stored or transmitted as plain text.</li>
+        <li>Exported PDFs, Excel files, JSON GST reports, and local backups stay on your device unless you explicitly choose to share them.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>3. Optional Cloud Sync &amp; Authentication (Supabase)</h2>
+      <p>
+        If you choose to sign in to enable multi-device Cloud Sync, we use <strong>Supabase</strong> (PostgreSQL &amp; Auth) to authenticate your account and synchronize your business records across your devices:
+      </p>
+      <ul>
+        <li><strong>Information collected:</strong> Your email address (for login and account management) and the business/accounting data you opt to sync.</li>
+        <li><strong>Security:</strong> All data transmitted between the app and Supabase is encrypted in transit using HTTPS/TLS.</li>
+        <li><strong>Usage:</strong> Your accounting data is used solely to provide sync and backup functionality to you. We do not sell, rent, or use your invoices or customer ledgers for advertising.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>4. Advertising (Google AdMob)</h2>
+      <p>
+        The free tier of the Android and iOS mobile app displays non-intrusive ads powered by <strong>Google AdMob</strong>.
+        AdMob may automatically collect and process device identifiers (such as the Google Advertising ID), approximate location derived from IP address, and ad interaction data in accordance with Google&rsquo;s privacy policies to serve and measure ads and prevent fraud.
+      </p>
+      <ul>
+        <li>Learn more about how Google uses information from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google Partner Sites Policy</a></li>
+        <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+      </ul>
+      <p>You can reset or limit your Advertising ID anytime from your Android device settings under <strong>Settings &rarr; Google &rarr; Ads</strong>.</p>
+    </div>
+
+    <div class="card">
+      <h2>5. Device Permissions Used</h2>
+      <ul>
+        <li><strong>Camera:</strong> Used strictly on-device to scan product barcodes and QR codes during billing or item creation. No photos or video streams are uploaded or saved by us.</li>
+        <li><strong>Bluetooth:</strong> Used strictly to discover, pair, and send ESC/POS receipt print commands directly to nearby thermal printers.</li>
+        <li><strong>Internet &amp; Network State:</strong> Used for optional Cloud Sync, checking connectivity for auto-sync, and loading Google AdMob ads on the free tier.</li>
+        <li><strong>External Apps (WhatsApp / Share):</strong> When you tap to send a payment reminder or share a PDF invoice, the app opens your chosen external app (such as WhatsApp) using your device&rsquo;s standard share/URL intent.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>6. Data Retention &amp; Deletion</h2>
+      <p>
+        Local business records remain on your device until you clear the app&rsquo;s storage or uninstall the app.
+        If you use Cloud Sync, your account and synced cloud data remain stored while your account is active.
+        You may permanently delete your account and associated cloud data at any time by following our instructions here:
+      </p>
+      <p><a href="account-deletion.html">VAIDEHI GST ERP &mdash; Account &amp; Data Deletion Instructions</a></p>
+    </div>
+
+    <div class="card">
+      <h2>7. Children&rsquo;s Privacy</h2>
+      <p>
+        VAIDEHI GST ERP is a business accounting and GST invoicing tool intended for adults and businesses (18+). It is not directed at children under 13, and we do not knowingly collect personal information from children.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time as we add new features or to comply with legal and platform requirements. Any updates will be posted on this page with an updated &ldquo;Last Updated&rdquo; date.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have any questions, concerns, or requests regarding this Privacy Policy or your data, please contact us at:
+      </p>
+      <p>
+        <strong>Developer / Support:</strong> VAIDEHI GST ERP<br />
+        <strong>Email:</strong> <a href="mailto:gufpatel3@gmail.com">gufpatel3@gmail.com</a><br />
+        <strong>Location:</strong> Ahmedabad, Gujarat, India
+      </p>
+    </div>
+
+    <div class="footer">
+      &copy; 2026 VAIDEHI GST ERP. All rights reserved.
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account Deletion — VAIDEHI GST ERP</title>
+  <style>
+    :root {
+      --bg: #f5f6fa;
+      --card: #ffffff;
+      --text: #1c2233;
+      --muted: #5a647a;
+      --accent: #3f48b6;
+      --danger: #b42318;
+      --danger-bg: #fef3f2;
+      --danger-border: #fecdca;
+      --border: #e6eaf2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 32px auto;
+      padding: 0 16px 48px;
+    }
+    .header {
+      background: linear-gradient(135deg, #1b2442, #3f48b6);
+      color: #fff;
+      border-radius: 16px;
+      padding: 28px 28px 24px;
+      margin-bottom: 20px;
+    }
+    .header h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+    }
+    .header p {
+      margin: 0;
+      opacity: 0.9;
+      font-size: 0.95rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin-bottom: 16px;
+    }
+    .notice {
+      background: var(--danger-bg);
+      border: 1px solid var(--danger-border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      color: var(--danger);
+      font-size: 0.94rem;
+      margin-top: 10px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+      color: #1b2442;
+    }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    ol, ul { margin: 8px 0 12px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    .btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 11px 18px;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .btn:hover { background: #333b9c; }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+    @media (max-width: 600px) {
+      .wrap { margin: 16px auto; }
+      .header, .card { padding: 20px 18px; border-radius: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <h1>Account &amp; Data Deletion</h1>
+      <p>VAIDEHI GST ERP &mdash; Request Permanent Removal of Your Cloud Account</p>
+    </div>
+
+    <div class="card">
+      <h2>Option 1: Delete Directly From the App (Fastest)</h2>
+      <p>If you are signed in to Cloud Sync inside <strong>VAIDEHI GST ERP</strong>, you can request account deletion directly from the app:</p>
+      <ol>
+        <li>Open <strong>VAIDEHI GST ERP</strong> on your device.</li>
+        <li>Go to <strong>More / Settings &rarr; Cloud Sync (Supabase) / Account</strong>.</li>
+        <li>Tap <strong>Delete Account</strong> and confirm the prompt.</li>
+      </ol>
+      <div class="notice">
+        <strong>Note:</strong> Deleting your cloud account is permanent and cannot be undone. Please export a local backup or Excel/PDF copy of your invoices before proceeding.
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Option 2: Request Deletion by Email</h2>
+      <p>If you no longer have access to the app, you can email us directly from your registered email address so we can verify your identity and delete your account:</p>
+      <ul>
+        <li><strong>To:</strong> <a href="mailto:gufpatel3@gmail.com">gufpatel3@gmail.com</a></li>
+        <li><strong>Subject:</strong> <code>VAIDEHI GST ERP - Account Deletion Request</code></li>
+        <li><strong>Include:</strong> The email address linked to your VAIDEHI GST ERP Cloud Sync account.</li>
+      </ul>
+      <a class="btn" href="mailto:gufpatel3@gmail.com?subject=VAIDEHI%20GST%20ERP%20-%20Account%20Deletion%20Request&body=Please%20permanently%20delete%20my%20VAIDEHI%20GST%20ERP%20cloud%20account%20and%20all%20associated%20synced%20data.%0A%0ARegistered%20Email%3A%20">Send Deletion Request Email</a>
+    </div>
+
+    <div class="card">
+      <h2>What Data Is Deleted?</h2>
+      <p>Once your request is processed (immediately for self-service in-app deletion, or within <strong>7 business days</strong> for email requests), the following data is permanently removed from our cloud servers (Supabase):</p>
+      <ul>
+        <li>Your authentication account (email address &amp; login session).</li>
+        <li>All cloud-synced business records tied to your account, including companies, financial years, party ledgers, products, godowns, stock movements, invoices, quotations, delivery challans, and voucher entries.</li>
+      </ul>
+      <p><strong>Data stored locally on your device:</strong> Because VAIDEHI GST ERP is offline-first, records already saved inside your phone or PC&rsquo;s local SQLite database remain on your device until you clear the app&rsquo;s storage or uninstall the app.</p>
+      <p><strong>Retention:</strong> We do not retain your personal business records after account deletion, except for minimal automated server security logs that expire automatically within standard backup rotation windows (typically up to 30 days) or where required by law.</p>
+    </div>
+
+    <div class="card">
+      <h2>Related Policy</h2>
+      <p>Read our full <a href="privacy-policy.html">Privacy Policy</a> for details on how VAIDEHI GST ERP handles data and permissions.</p>
+    </div>
+
+    <div class="footer">
+      &copy; 2026 VAIDEHI GST ERP &nbsp;&middot;&nbsp; Ahmedabad, Gujarat, India
+    </div>
+  </div>
+</body>
+</html>
